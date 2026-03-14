@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(maman.png);
+    background-position: center;
+    background-size: cover;
+
+}
+section{
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    width: 420px;
+    border-radius: 20px;
+}
+section h1{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+}
+.input{
+    width: 100px;
+    padding: 15px;
+    border-radius: 25px;
+}
+.input input{
+    width: 500%;
+    padding: 15px;
+    border-radius: 25px;
+    outline: none;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding-right: 40px;
+}
+.input input::placeholder{
+    color: white;
+}
+.remenber-forgot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    color: white;
+    margin-bottom: 25px;
+}
+.remenber-forgot a, .register-link{
+    color: white;
+    text-decoration: none;
+    transition: 1s;
+    font-weight: bold;
+}
+.remenber-forgot a:hover, .register-link{
+    text-decoration: underline;
+}
+.login-btn{
+    width: 100%;
+    padding: 15px;
+    border-radius: 25px;
+    outline: none;
+    border: Opx;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 1s;
+}
+.login-btn:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+.register-link{
+    text-align: center;
+    margin-top: 25px;
+    color: white;
+    font-size: 20px;
+}
